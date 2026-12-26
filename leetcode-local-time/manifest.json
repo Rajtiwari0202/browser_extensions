@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "LeetCode Local Time Converter",
+    "version": "1.0",
+    "description": "Automatically converts UTC timestamps on LeetCode to your local timezone.",
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://leetcode.com/*"
+    ],
+    "icons": {
+        "128": "icon.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icon.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://leetcode.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}

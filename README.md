@@ -1,0 +1,18 @@
+# Cool Browser Extensions
+
+A collection of lightweight, zero-dependency Chrome/Edge extensions built to solve everyday developer and student friction points.
+
+## Extensions Included
+
+| Extension | Description | Tech |
+| :--- | :--- | :--- |
+| **[LeetCode Local Time](./leetcode-local-time)** | Automatically converts `UTC` timestamps on LeetCode to your local timezone and displays a live daily reset countdown. | Manifest V3, Vanilla JS, MutationObserver |
+
+---
+
+## How to Install Any Extension (Free, 30 Seconds)
+1. Click the green **Code** button at the top of this repository and select **Download ZIP** (or run `git clone`).
+2. Extract the downloaded ZIP file on your computer.
+3. Open Chrome (or Edge / Brave) and go to `chrome://extensions/`.
+4. Turn on **Developer mode** (toggle in the top-right corner).
+5. Click **Load unpacked** and select the specific extension folder (e.g., `leetcode-local-time`).
