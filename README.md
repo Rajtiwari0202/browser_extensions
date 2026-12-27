@@ -17,3 +17,9 @@ A collection of lightweight, zero-dependency Chrome/Edge extensions built to sol
 3. Open Chrome (or Edge / Brave) and go to `chrome://extensions/`.
 4. Turn on **Developer mode** (toggle in the top-right corner).
 5. Click **Load unpacked** and select the specific extension folder (e.g., `leetcode-local-time` or `study-clock`).
+
+---
+
+## License
+
+This repository is licensed under the [MIT License](./LICENSE) — feel free to use, modify, and distribute these extensions.
