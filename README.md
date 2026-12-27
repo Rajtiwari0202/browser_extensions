@@ -8,6 +8,7 @@ A collection of lightweight, zero-dependency Chrome/Edge extensions built to sol
 | :--- | :--- | :--- |
 | **[LeetCode Local Time](./leetcode-local-time)** | Automatically converts `UTC` timestamps on LeetCode to your local timezone and displays a live daily reset countdown. | Manifest V3, Vanilla JS, MutationObserver |
 | **[Study Clock](./study-clock)** | Draggable floating study timer with Stopwatch & Pomodoro modes, daily study hours log, streak tracker, and Web Audio chime alerts. | Manifest V3, Shadow DOM, Web Audio API, Alarms API |
+| **[Quick Scratchpad](./quick-scratchpad)** | Instant auto-saving browser notepad and one-click code snippet vault in your toolbar. | Manifest V3, Vanilla JS, Clipboard API |
 
 ---
 
