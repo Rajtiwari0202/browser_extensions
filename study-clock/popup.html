@@ -1,0 +1,122 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        width: 270px;
+        padding: 16px;
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #18181b;
+        color: #f4f4f5;
+        margin: 0;
+      }
+      .stats {
+        display: flex;
+        justify-content: space-between;
+        background: #27272a;
+        padding: 10px 14px;
+        border-radius: 8px;
+        margin-bottom: 14px;
+        border: 1px solid #3f3f46;
+      }
+      .stat-box {
+        text-align: center;
+      }
+      .stat-val {
+        font-size: 15px;
+        font-weight: 700;
+        color: #f59e0b;
+      }
+      .stat-lbl {
+        font-size: 11px;
+        color: #a1a1aa;
+        margin-top: 2px;
+      }
+      .center {
+        text-align: center;
+      }
+      select {
+        width: 100%;
+        background: #27272a;
+        color: #f4f4f5;
+        border: 1px solid #3f3f46;
+        padding: 6px 10px;
+        border-radius: 6px;
+        font-size: 13px;
+      }
+      #clock {
+        font-size: 36px;
+        font-weight: 700;
+        margin: 16px 0;
+        font-variant-numeric: tabular-nums;
+        color: #3b82f6;
+      }
+      .controls {
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        margin-bottom: 14px;
+      }
+      button {
+        flex: 1;
+        padding: 9px 14px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 13px;
+        background: #3b82f6;
+        color: white;
+      }
+      button:hover {
+        opacity: 0.9;
+      }
+      button#resetBtn {
+        background: #3f3f46;
+      }
+      .toggle-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 12px;
+        color: #d4d4d8;
+        border-top: 1px solid #27272a;
+        padding-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stats">
+      <div class="stat-box">
+        <div class="stat-val" id="streakVal">0 days</div>
+        <div class="stat-lbl">Study Streak</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-val" id="todayVal">0h 0m</div>
+        <div class="stat-lbl">Studied Today</div>
+      </div>
+    </div>
+
+    <div class="center">
+      <select id="modeSelect">
+        <option value="stopwatch">Stopwatch (Count Up)</option>
+        <option value="pomodoro">Pomodoro (25m)</option>
+      </select>
+      <div id="clock">00:00:00</div>
+      <div class="controls">
+        <button id="toggleBtn">Start</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </div>
+
+    <div class="toggle-row">
+      <span>Floating On-Page Timer</span>
+      <input type="checkbox" id="overlayToggle" checked />
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
